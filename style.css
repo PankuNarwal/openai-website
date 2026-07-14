@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#10a37f;
+}
+
+ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+}
+
+.login-btn,
+.hero-btn{
+    background:#10a37f;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.hero{
+    text-align:center;
+    margin-top:120px;
+}
+
+.hero h1{
+    font-size:60px;
+    max-width:900px;
+    margin:auto;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#cbd5e1;
+    font-size:20px;
+}
+
+.hero-btn{
+    margin-top:35px;
+}
